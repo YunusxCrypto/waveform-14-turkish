@@ -164,7 +164,7 @@ def install(exe_path: str, lang_path: str, check_only: bool = False) -> None:
 
 
 def disable_quick_edit() -> None:
-    """Windows CMD ekranina yanlislikla tiklaninca donmayi (QuickEdit) engeller."""
+    """(QuickEdit) engeller."""
     if os.name != "nt":
         return
     try:
